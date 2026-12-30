@@ -12,7 +12,7 @@
 
 ## About Me
 
-- **Education:** BCA in Artificial Intelligence & Data Science, Graphic Era (Deemed to be University), Dehradun (`CGPA: 7.88 / 10`, no backlogs, graduating May 2027).
+- **Education:** BCA in Artificial Intelligence & Data Science, Graphic Era (Deemed to be University), Dehradun (graduating in May 2027).
 - **Focus Areas:** Data cleaning & validation, exploratory data analysis, SQL querying, model evaluation, and decision-focused dashboards.
 - **Approach:** Grounded in evidence over headline metrics, with clear documentation of assumptions, validation protocols, and limitations.
 - **Location:** Dehradun, Uttarakhand, India (Open to relocate).
